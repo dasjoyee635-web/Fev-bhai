@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Ayush ❤️ | Raksha Bandhan</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@400;500;600;700&display=swap');
+*{box-sizing:border-box;margin:0;padding:0}
+body{
+  min-height:100vh;overflow:hidden;font-family:Poppins,sans-serif;
+  background:linear-gradient(135deg,#fff0f5,#ffe4ec 45%,#fff7df);
+  color:#5a1830;
+}
+#app{height:100vh;position:relative}
+.slide{
+  position:absolute;inset:0;display:flex;align-items:center;justify-content:center;
+  padding:28px;opacity:0;pointer-events:none;transform:scale(1.04);
+  transition:opacity .65s ease,transform .65s ease;
+}
+.slide.active{opacity:1;pointer-events:auto;transform:scale(1)}
+.card{
+  width:min(900px,94vw);max-height:88vh;overflow:auto;text-align:center;
+  padding:42px 28px;border:1px solid rgba(255,255,255,.8);
+  border-radius:32px;background:rgba(255,255,255,.64);
+  backdrop-filter:blur(14px);box-shadow:0 20px 70px rgba(122,31,62,.16);
+}
+h1,h2{font-family:"Great Vibes",cursive;font-weight:400}
+h1{font-size:clamp(58px,11vw,100px);line-height:1.05}
+h2{font-size:clamp(42px,8vw,72px);margin-bottom:15px}
+p{font-size:clamp(15px,2.5vw,19px);line-height:1.8}
+.kicker{letter-spacing:4px;text-transform:uppercase;font-size:12px;font-weight:700;opacity:.7;margin-bottom:12px}
+.btn{
+  margin-top:26px;border:0;border-radius:999px;padding:14px 25px;
+  background:#a51f4b;color:white;font-weight:700;font-size:15px;cursor:pointer;
+  box-shadow:0 9px 25px rgba(165,31,75,.25);transition:.2s;
+}
+.btn:hover{transform:translateY(-2px)}
+.nav{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);z-index:30;display:flex;gap:10px}
+.nav button{width:42px;height:42px;border:0;border-radius:50%;background:#fff;color:#8b2045;box-shadow:0 5px 18px #0001;cursor:pointer}
+.dots{position:fixed;top:18px;left:50%;transform:translateX(-50%);z-index:30;display:flex;gap:5px}
+.dot{width:7px;height:7px;border-radius:50%;background:#fff8;transition:.3s}.dot.on{width:22px;border-radius:8px;background:#a51f4b}
+.floating{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+.heart{position:absolute;bottom:-40px;font-size:22px;animation:float 8s linear infinite;opacity:.6}
+@keyframes float{to{transform:translateY(-110vh) rotate(25deg);opacity:0}}
+.memory{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:24px}
+.mem{height:170px;border-radius:20px;display:flex;align-items:center;justify-content:center;background:linear-gradient(145deg,#ffd2df,#fff);font-weight:600;color:#8c2850}
+.list{display:grid;gap:13px;max-width:620px;margin:22px auto;text-align:left}
+.item{background:#fff8;padding:14px 18px;border-radius:16px;border-left:4px solid #c52b5b}
+.rakhi{
+  width:190px;height:190px;margin:24px auto;border-radius:50%;
+  display:flex;align-items:center;justify-content:center;position:relative;
+  background:radial-gradient(circle,#ffd76b 0 15%,#e3a72f 16% 25%,#d54b69 26% 39%,#f4c64f 40% 52%,#c52b5b 53% 62%,transparent 63%);
+  box-shadow:0 0 0 15px #fff6,0 0 45px #d54b6955;
+  transition:transform 1s;
+}
+.rakhi span{font-size:44px}.wrist{height:45px;width:80%;max-width:500px;background:#f0b38e;border-radius:30px;margin:auto;opacity:.75}
+.rakhi.tied{transform:translateY(50px) scale(.65)}
+.gift{font-size:100px;cursor:pointer;animation:bob 1.5s infinite alternate}@keyframes bob{to{transform:translateY(-9px)}}
+.big{font-size:30px;font-weight:700;margin-top:12px}
+.quote{font-family:"Great Vibes";font-size:36px;margin-top:18px}
+.confetti{position:fixed;inset:0;pointer-events:none;z-index:100}
+.conf{position:absolute;top:-20px;width:9px;height:16px;animation:fall 2.8s linear forwards}
+@keyframes fall{to{transform:translateY(110vh) rotate(720deg)}}
+.photo-note{font-size:13px;opacity:.65;margin-top:14px}
+@media(max-width:650px){.memory{grid-template-columns:1fr}.mem{height:120px}.card{padding:34px 19px}.nav{bottom:12px}}
+</style>
+</head>
+<body>
+<div id="app">
+<div class="floating" id="float"></div>
+<div class="dots" id="dots"></div>
+
+<section class="slide active"><div class="card">
+  <div class="kicker">A little surprise for</div><h1>Ayush ❤️</h1>
+  <p>Hey Bhai! I made something special for you…<br>Because you're my forever partner-in-crime. 🫶</p>
+  <button class="btn" onclick="next()">Start the Surprise ✨</button>
+</div></section>
+
+<section class="slide"><div class="card">
+  <div class="kicker">Chapter 01</div><h2>Our Little Story 🥹</h2>
+  <p>একসাথে বড় হওয়া, অকারণে ঝগড়া করা, একে অপরকে বিরক্ত করা—<br>
+  আর দরকারের সময় চুপচাপ পাশে দাঁড়িয়ে যাওয়া।<br><br>
+  আমাদের bond-টা perfect না, কিন্তু আমার কাছে এটা সবচেয়ে special। ❤️</p>
+  <button class="btn" onclick="next()">Next →</button>
+</div></section>
+
+
+
+<section class="slide"><div class="card">
+  <div class="kicker">Chapter 02</div><h2>The Fighting Department 😂</h2>
+  <div class="list">
+    <div class="item">🥊 আমরা ঝগড়া করি।</div><div class="item">😤 রাগ করি।</div>
+    <div class="item">😂 একে অপরকে বিরক্ত করি।</div><div class="item">❤️ তারপর আবার ঠিক হয়ে যাই।</div>
+  </div>
+  <p class="quote">“But I wouldn't trade you for anyone.”</p>
+  <button class="btn" onclick="next()">Next →</button>
+</div></section>
+
+<section class="slide"><div class="card">
+  <div class="kicker">Things I Never Say</div><h2>Dear Ayush 💌</h2>
+  <p id="type"></p>
+  <button class="btn" onclick="next()">Keep Going →</button>
+</div></section>
+
+<section class="slide"><div class="card">
+  <div class="kicker">Official Award 🏆</div><h2>Best Brother Ever 👑</h2>
+  <div class="list">
+    <div class="item">🛡️ My protector</div><div class="item">🤝 My support system</div>
+    <div class="item">😂 My annoying partner-in-crime</div><div class="item">❤️ My forever brother</div>
+  </div>
+  <button class="btn" onclick="next()">One More Thing…</button>
+</div></section>
+
+<section class="slide"><div class="card">
+  <div class="kicker">The Main Moment</div><h2>Bhai, হাতটা দাও তো… 🎀</h2>
+  <div class="wrist"></div><div class="rakhi" id="rakhi"><span>🪷</span></div>
+  <p id="rakhiText">নিচের button-এ click করো।</p>
+  <button class="btn" onclick="tieRakhi()">Rakhi Poriye Dao ❤️</button>
+</div></section>
+
+<section class="slide"><div class="card">
+  <div class="kicker">A Promise 🤝</div><h2>Just One Promise</h2>
+  <p>জীবন যতই busy হয়ে যাক,<br>যতই ঝগড়া হোক,<br>তুই সবসময় আমার ভাই থাকবি,<br>আর আমি সবসময় তোর পাশে থাকব। ❤️</p>
+  <p class="quote">“Always us.”</p>
+  <button class="btn" onclick="next()">There's a Surprise 🎁</button>
+</div></section>
+
+<section class="slide"><div class="card">
+  <div class="kicker">For You</div><h2>One Last Surprise 🎁</h2>
+  <div class="gift" onclick="openGift()">🎁</div>
+  <p id="giftText">Gift box-টা খুলে দেখো…</p>
+  <button class="btn" onclick="openGift()">Open Your Gift ✨</button>
+</div></section>
+
+<section class="slide"><div class="card">
+  <div class="kicker">Happy Raksha Bandhan</div><h2>Ayush, You’re My Favourite. ❤️</h2>
+  <p>যতই ঝগড়া করি না কেন,<br>তুই সবসময় আমার favourite brother থাকবি।</p>
+  <p class="quote">“Love you, Bhai! 🫶”</p>
+  <div class="big">Happy Raksha Bandhan! 🎀</div>
+  <button class="btn" onclick="celebrate()">Celebrate Again ✨</button>
+</div></section>
+
+<div class="nav"><button onclick="prev()">‹</button><button onclick="next()">›</button></div>
+<div class="confetti" id="confetti"></div>
+</div>
+
+<script>
+const slides=[...document.querySelectorAll('.slide')], dots=document.getElementById('dots');
+let current=0;
+slides.forEach((_,i)=>{let d=document.createElement('span');d.className='dot'+(i===0?' on':'');dots.appendChild(d)});
+function show(i){
+  current=(i+slides.length)%slides.length;
+  slides.forEach((s,n)=>s.classList.toggle('active',n===current));
+  [...dots.children].forEach((d,n)=>d.classList.toggle('on',n===current));
+}
+function next(){show(current+1)}
+function prev(){show(current-1)}
+document.addEventListener('keydown',e=>{if(e.key==='ArrowRight')next();if(e.key==='ArrowLeft')prev()});
+
+const typeText="সবসময় মুখে বলা হয় না, কিন্তু তুই আমার জীবনের এমন একজন মানুষ যার presence-টা আমি সবসময় value করি। তোর জন্য আমার wish একটাই—তুই সবসময় happy থাকিস, নিজের স্বপ্নগুলো পূরণ করিস, আর এমনই থাকিস। ❤️";
+let typed=false;
+function typeWriter(){
+ if(typed)return; typed=true; let el=document.getElementById('type'),i=0;
+ const timer=setInterval(()=>{el.textContent=typeText.slice(0,++i);if(i>=typeText.length)clearInterval(timer)},25);
+}
+const observer=new MutationObserver(()=>{if(slides[4].classList.contains('active'))typeWriter()});
+observer.observe(document.getElementById('app'),{subtree:true,attributes:true});
+
+function tieRakhi(){
+ document.getElementById('rakhi').classList.add('tied');
+ document.getElementById('rakhiText').textContent="Rakhi tied! এবার officially তুমি আমার favourite Bhai. ❤️";
+ confetti();
+}
+function openGift(){
+ document.getElementById('giftText').innerHTML="<b>Surprise! ❤️</b><br>তোর জন্য unlimited ভালোবাসা, lifelong support আর হাজারটা annoying moments! 😂🫶";
+ confetti();
+}
+function confetti(){
+ const box=document.getElementById('confetti');box.innerHTML='';
+ for(let i=0;i<90;i++){let c=document.createElement('i');c.className='conf';c.style.left=Math.random()*100+'%';c.style.animationDelay=Math.random()*.7+'s';c.style.transform=`rotate(${Math.random()*360}deg)`;c.style.background=['#d52f62','#f0b43c','#8d2b57','#ff8eae','#6b3d8e'][i%5];box.appendChild(c)}
+ setTimeout(()=>box.innerHTML='',3500);
+}
+function celebrate(){confetti();show(0)}
+for(let i=0;i<18;i++){let h=document.createElement('div');h.className='heart';h.textContent=['❤️','💗','✨','🎀'][i%4];h.style.left=Math.random()*100+'%';h.style.animationDelay=Math.random()*7+'s';h.style.animationDuration=6+Math.random()*5+'s';document.getElementById('float').appendChild(h)}
+</script>
+</body>
+</html>
